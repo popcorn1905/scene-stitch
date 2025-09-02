@@ -1,0 +1,146 @@
+/* App.css with Dark Mode Support */
+
+/* Light mode (default) variables */
+:root {
+  --bg-color: #f9f9fb;
+  --text-color: #222;
+  --header-color: #1a1a2e;
+  --subheader-color: #3a3a55;
+  --paragraph-color: #444;
+  --button-bg-gradient-start: #6c63ff;
+  --button-bg-gradient-end: #4a3dff;
+  --button-hover-bg-gradient-start: #5a52e0;
+  --button-hover-bg-gradient-end: #907dff;
+  --button-text-color: white;
+  --upload-border-color: #6c63ff;
+  --upload-border-hover-color: #4a3dff;
+  --upload-bg: #fff;
+  --upload-bg-hover: #f4f4ff;
+}
+
+/* Dark mode variables */
+.dark {
+  --bg-color: #121627;
+  --text-color: #d0d2e9;
+  --header-color: #8ca0ff;
+  --subheader-color: #a5adcc;
+  --paragraph-color: #b0b6d6;
+  --button-bg-gradient-start: #4a4fff;
+  --button-bg-gradient-end: #7172ff;
+  --button-hover-bg-gradient-start: #3639bb;
+  --button-hover-bg-gradient-end: #6163c7;
+  --button-text-color: white;
+  --upload-border-color: #8ca0ff;
+  --upload-border-hover-color: #a5adcc;
+  --upload-bg: #1e203f;
+  --upload-bg-hover: #2a2c56;
+}
+
+/* General styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-color);
+  margin: 0;
+  padding: 0;
+  color: var(--text-color);
+}
+
+.app-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  width: 100px;
+  margin: 0 auto 1rem;
+  display: block;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--header-color);
+  margin-bottom: 0.5rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-top: 1.5rem;
+  color: var(--subheader-color);
+}
+
+p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--paragraph-color);
+}
+
+.upload-section {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.file-input {
+  padding: 10px;
+  border: 2px solid var(--upload-border-color);
+  border-radius: 8px;
+  background-color: var(--upload-bg);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.file-input:hover {
+  border-color: var(--upload-border-hover-color);
+  background-color: var(--upload-bg-hover);
+}
+
+.upload-btn, button {
+  margin-left: 15px;
+  padding: 10px 18px;
+  background: linear-gradient(
+    135deg,
+    var(--button-bg-gradient-start),
+    var(--button-bg-gradient-end)
+  );
+  border: none;
+  border-radius: 8px;
+  color: var(--button-text-color);
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s;
+}
+
+.upload-btn:hover,
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Dark mode toggle button */
+.dark-toggle-btn {
+  margin-top: 1rem;
+  padding: 8px 16px;
+  background: linear-gradient(
+    135deg,
+    var(--button-bg-gradient-start),
+    var(--button-bg-gradient-end)
+  );
+  border: none;
+  border-radius: 20px;
+  color: var(--button-text-color);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.dark-toggle-btn:hover {
+  background: linear-gradient(
+    135deg,
+    var(--button-hover-bg-gradient-start),
+    var(--button-hover-bg-gradient-end)
+  );
+}

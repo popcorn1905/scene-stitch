@@ -1,0 +1,37 @@
+/* upload.css */
+
+/* Buttons container spacing */
+.upload-buttons {
+  margin-top: 2rem;
+}
+
+/* Button styles with CSS variables for colors */
+button {
+  background: linear-gradient(
+    135deg,
+    var(--button-bg-gradient-start),
+    var(--button-bg-gradient-end)
+  );
+  color: var(--button-text-color);
+  border: none;
+  padding: 12px 20px;
+  margin: 0 10px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(
+    135deg,
+    var(--button-hover-bg-gradient-start),
+    var(--button-hover-bg-gradient-end)
+  );
+  transform: translateY(-3px);
+}
+
+button:active {
+  transform: translateY(1px);
+}
